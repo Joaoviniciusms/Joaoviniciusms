@@ -8,8 +8,8 @@ I am a Computer Science student at CESAR School in Recife, Brazil. I am learning
 ## 📈 Currently working on:
 
   - **Accessible Mobility Project**: a project that aims to make mobility easier for people with disabilities through accessible and innovative technology.
-     **[Sentinela Log](https://github.com/felipenun-codes/sentinelalog)**
   - **Sentinela Log**: a CRUD system for registering students, teachers, and administrators, featuring a robust security system.
+     **[Sentinela Log](https://github.com/felipenun-codes/sentinelalog)**
   - **Big Data Management Solutions** (solo project): a project focused on solutions to optimize the management of large volumes of data.
 
 
