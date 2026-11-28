@@ -16,7 +16,11 @@ I am a Computer Science student at CESAR School in Recife, Brazil. I am learning
 
 
  ## 👨🏻‍💻 Currently learning: 
- - Continuously improving my skills in Python, JavaScript, and C, while also seeking knowledge in specific areas such as Cybersecurity and Data Engineering.
+ - Continuously improving my skills in Python, JavaScript, and C in embedded systems, while also seeking knowledge in specific areas such as Cybersecurity and Data Engineering.
+
+   ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+  ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+  ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 
 
 ## 🎯 Areas of interest:
