@@ -31,7 +31,7 @@ I am a Computer Science student at CESAR School in Recife, Brazil. I am learning
 - 🖥️ Software development and secure systems
 
 ## 💼 My portfolio website:
-    **[Link:](https://joaoviniciusms.github.io/Portif-lio/)**
+    **[Acessar Portfólio](https://joaoviniciusms.github.io/Portif-lio/)**
 
 
 
